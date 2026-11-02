@@ -1,0 +1,16 @@
+Department,Title,Groups
+Finance,*,RG-Finance-Share
+Finance,Accountant,RG-Finance-ERP-User
+Finance,Finance Manager,RG-Finance-ERP-Approver;RG-Finance-Reports
+HR,*,RG-HR-Share
+HR,HR Generalist,RG-HR-HRIS-User
+HR,HR Manager,RG-HR-HRIS-Admin;RG-HR-HRIS-User
+IT,*,RG-IT-Share;RG-IT-Ticketing
+IT,Service Desk Analyst,RG-IT-ServiceDesk
+IT,Systems Administrator,RG-IT-ServerAdmins
+Sales,*,RG-Sales-Share;RG-Sales-CRM-User
+Sales,Account Executive,RG-Sales-Pipeline
+Sales,Sales Manager,RG-Sales-CRM-Manager;RG-Sales-Pipeline
+Engineering,*,RG-Eng-Share;RG-Eng-Git
+Engineering,Software Engineer,RG-Eng-CI-User
+Engineering,Engineering Manager,RG-Eng-CI-Admin;RG-Eng-CI-User

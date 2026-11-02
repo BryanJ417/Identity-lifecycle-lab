@@ -1,0 +1,9 @@
+SamAccountName,Category,Item,Decision,DecidedBy,DecisionComment
+derek.chen,OverPrivileged,Domain Admins,Revoke,rafael.gomez,Service desk role does not need Domain Admins; use delegated password-reset rights instead.
+jdoe.old,Orphaned,Account,Revoke,iam.team,No HR record for E0999; former admin account.
+jdoe.old,OverPrivileged,Domain Admins,Revoke,iam.team,Remove privileged access from orphaned account.
+kevin.brooks,Stale,Account,Approve,aisha.bello,Transferred to Engineering this week; confirmed active.
+priya.shah,OverPrivileged,Finance-Payroll-Legacy,Revoke,maria.lopez,Legacy payroll app retired; access no longer needed.
+svc-sqlbackup,OverPrivileged,Backup Operators,Approve,rafael.gomez,Required for nightly SQL backups; owner rafael.gomez.
+temp.contractor,Orphaned,Account,Revoke,iam.team,Contract ended after Q2 trade show.
+temp.contractor,Stale,Account,Revoke,iam.team,Contract ended after Q2 trade show.

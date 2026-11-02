@@ -1,0 +1,17 @@
+EmployeeID,FirstName,LastName,Department,Title,ManagerEmployeeID,Status,StartDate,EndDate
+E1001,Maria,Lopez,Finance,Finance Manager,,Active,2021-03-15,
+E1002,Priya,Shah,Finance,Accountant,E1001,Active,2023-06-01,
+E1003,Tom,Reilly,Finance,Accountant,E1001,Active,2026-11-02,
+E1004,Angela,Price,HR,HR Manager,,Active,2020-01-06,
+E1005,Samuel,Okafor,HR,HR Generalist,E1004,Active,2026-11-02,
+E1006,Derek,Chen,IT,Service Desk Analyst,E1008,Active,2024-02-12,
+E1007,Lena,Novak,IT,Service Desk Analyst,E1008,Active,2026-11-02,
+E1008,Rafael,Gomez,IT,Systems Administrator,,Active,2019-09-09,
+E1009,Kevin,Brooks,Sales,Account Executive,E1010,Active,2022-04-18,
+E1010,Nadia,Haddad,Sales,Sales Manager,,Active,2018-07-23,
+E1011,Chris,Wong,Sales,Account Executive,E1010,Active,2026-11-02,
+E1012,Aisha,Bello,Engineering,Engineering Manager,,Active,2020-10-05,
+E1013,Marcus,Lee,Engineering,Software Engineer,E1012,Active,2026-11-02,
+E1014,Sofia,Rossi,Engineering,Software Engineer,E1012,Active,2026-11-16,
+E1015,Chris,Wong,Engineering,Software Engineer,E1012,Active,2026-11-02,
+E1016,Olivia,Grant,Finance,Accountant,E1001,Terminated,2022-01-10,2026-10-30

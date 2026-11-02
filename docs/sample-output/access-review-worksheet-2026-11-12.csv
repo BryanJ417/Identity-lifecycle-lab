@@ -1,0 +1,4 @@
+"FindingId","Reviewer","SamAccountName","DisplayName","EmployeeID","Department","Title","Enabled","Category","Severity","Item","Reason","Evidence","RecommendedAction","Decision","DecisionComment","DecidedBy","DecidedOn"
+"F0001","aisha.bello","kevin.brooks","Kevin Brooks","E1009","Engineering","Software Engineer","True","Stale","Medium","Account","No logon in 145 days (threshold 90).","LastLogonDate=2026-06-20","DisableAccount","","","",""
+"F0002","IAM-Team","svc-sqlbackup","SQL Backup Service","","IT","","True","OverPrivileged","Medium","Backup Operators","Service account in a privileged group; confirm owner and business need.","member of Backup Operators","Investigate","","","",""
+"F0003","IAM-Team","jdoe.old","John Doe","E0999","IT","Systems Administrator","False","OverPrivileged","Low","RG-AllStaff","Disabled account still holds group membership (residual access).","Enabled=False, member of RG-AllStaff","RemoveGroup","","","",""

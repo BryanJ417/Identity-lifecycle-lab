@@ -1,0 +1,6 @@
+# Run output (mock directory state, logs, reviews, test XML)
+out/
+
+# Never commit exported temporary passwords
+*creds*.csv
+*credentials*.csv

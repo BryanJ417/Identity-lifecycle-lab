@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access Review - 2026-11-09</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1f23;--muted:#62666d;--line:#e3e3df;--high:#b42318;--high-bg:#fdecea;--med:#a15c07;--med-bg:#fff4e0;--low:#3b5b8c;--low-bg:#eaf0fa}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--card:#1d1f23;--ink:#ececec;--muted:#a0a4aa;--line:#2e3136;--high:#ff8a80;--high-bg:#3a1d1b;--med:#ffc266;--med-bg:#3a2c14;--low:#9dbcf0;--low-bg:#1c2738}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:32px 16px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 24px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tile .n{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums}.tile .l{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.tile.high .n{color:var(--high)}
+.wrap{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:900px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}tr:last-child td{border-bottom:0}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px}.ev{color:var(--muted);font-size:12px;margin-top:2px}
+.sev{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.sev.high{color:var(--high);background:var(--high-bg)}.sev.medium{color:var(--med);background:var(--med-bg)}.sev.low{color:var(--low);background:var(--low-bg)}
+.empty{color:var(--muted);text-align:center;padding:24px}
+footer{color:var(--muted);font-size:12px;margin-top:16px}
+</style></head><body><main>
+<h1>Q4 2026 Access Review</h1>
+<p class="sub">As of 2026-11-09 &middot; Directory: Mock &middot; Reviewers record a Decision (Approve / Revoke) for each finding in the worksheet CSV.</p>
+<div class="tiles">
+<div class="tile "><div class="n">20</div><div class="l">Accounts reviewed</div></div>
+<div class="tile "><div class="n">6</div><div class="l">Accounts flagged</div></div>
+<div class="tile "><div class="n">2</div><div class="l">Orphaned</div></div>
+<div class="tile "><div class="n">2</div><div class="l">Stale</div></div>
+<div class="tile "><div class="n">4</div><div class="l">Over-privileged</div></div>
+<div class="tile high"><div class="n">3</div><div class="l">High severity</div></div>
+</div>
+<div class="wrap"><table>
+<thead><tr><th>ID</th><th>Severity</th><th>Category</th><th>Account</th><th>Item</th><th>Reason / evidence</th><th>Recommended</th><th>Reviewer</th></tr></thead>
+<tbody>
+<tr><td class="mono">F0001</td><td><span class="sev high">High</span></td><td>OverPrivileged</td><td class="mono">derek.chen</td><td class="mono">Domain Admins</td><td>Privileged group not granted by role &#39;IT / Service Desk Analyst&#39;.<div class="ev">member of Domain Admins; role entitlements: RG-AllStaff, RG-IT-ServiceDesk, RG-IT-Share, RG-IT-Ticketing</div></td><td>RemoveGroup</td><td class="mono">rafael.gomez</td></tr>
+<tr><td class="mono">F0002</td><td><span class="sev high">High</span></td><td>Orphaned</td><td class="mono">jdoe.old</td><td class="mono">Account</td><td>EmployeeID E0999 does not exist in the HR source.<div class="ev">EmployeeID=E0999</div></td><td>DisableAccount</td><td class="mono">IAM-Team</td></tr>
+<tr><td class="mono">F0003</td><td><span class="sev high">High</span></td><td>OverPrivileged</td><td class="mono">jdoe.old</td><td class="mono">Domain Admins</td><td>Privileged group held by an account with no active HR identity.<div class="ev">member of Domain Admins</div></td><td>RemoveGroup</td><td class="mono">IAM-Team</td></tr>
+<tr><td class="mono">F0004</td><td><span class="sev medium">Medium</span></td><td>Stale</td><td class="mono">kevin.brooks</td><td class="mono">Account</td><td>No logon in 142 days (threshold 90).<div class="ev">LastLogonDate=2026-06-20</div></td><td>DisableAccount</td><td class="mono">aisha.bello</td></tr>
+<tr><td class="mono">F0005</td><td><span class="sev medium">Medium</span></td><td>OverPrivileged</td><td class="mono">priya.shah</td><td class="mono">Finance-Payroll-Legacy</td><td>Group not in role entitlements for &#39;Finance / Accountant&#39;.<div class="ev">member of Finance-Payroll-Legacy; role entitlements: RG-AllStaff, RG-Finance-ERP-User, RG-Finance-Share</div></td><td>RemoveGroup</td><td class="mono">maria.lopez</td></tr>
+<tr><td class="mono">F0006</td><td><span class="sev medium">Medium</span></td><td>OverPrivileged</td><td class="mono">svc-sqlbackup</td><td class="mono">Backup Operators</td><td>Service account in a privileged group; confirm owner and business need.<div class="ev">member of Backup Operators</div></td><td>Investigate</td><td class="mono">IAM-Team</td></tr>
+<tr><td class="mono">F0007</td><td><span class="sev medium">Medium</span></td><td>Orphaned</td><td class="mono">temp.contractor</td><td class="mono">Account</td><td>No EmployeeID; account is not correlated to any HR identity.<div class="ev">EmployeeID is empty</div></td><td>DisableAccount</td><td class="mono">IAM-Team</td></tr>
+<tr><td class="mono">F0008</td><td><span class="sev medium">Medium</span></td><td>Stale</td><td class="mono">temp.contractor</td><td class="mono">Account</td><td>No logon in 192 days (threshold 90).<div class="ev">LastLogonDate=2026-05-01</div></td><td>DisableAccount</td><td class="mono">IAM-Team</td></tr>
+</tbody></table></div>
+<footer>Generated by IdentityLab Invoke-AccessReview. Worksheet: access-review-worksheet-2026-11-09.csv</footer>
+</main></body></html>
