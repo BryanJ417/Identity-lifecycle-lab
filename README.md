@@ -108,6 +108,9 @@ validation checklist for the AD run.
 61 Pester tests cover HR validation, naming, lifecycle states, every JML event, the safety stop, `-WhatIf`,
 audit logging, failure handling, every review rule, remediation, and the AD provider (with AD cmdlets mocked).
 
+The results in this repo come from the mock directory and mocked AD cmdlets. A run against a real domain controller is
+not recorded yet; the lab validation tables in the runbooks are still blank.
+
 ```powershell
 Install-Module Pester -MinimumVersion 5.3 -Scope CurrentUser   # once
 ./tests/Invoke-LabTests.ps1                                     # writes docs/test-results.md
